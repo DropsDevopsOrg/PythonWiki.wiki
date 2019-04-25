@@ -1,1 +1,1 @@
-this is footer
+关于python方面知识的整理与收集
